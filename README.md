@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi there! 👋
 
-<!--
-**Mariamtikaradze/mariamtikaradze** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+I'm a student currently learning **Front-End Development**. I'm building my skills in:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌐 HTML
+- 🎨 CSS
+- ⚡ JavaScript
+- 📘 TypeScript
+- ⚛️ React
+
+I'm passionate about improving my development skills by building projects and exploring new technologies.
+
+## Interests
+
+- 🎵 Listening to music
+- 💪 Going to the gym and staying active
+- 🚀 Exploring new technologies and learning new things
+
+## Currently
+
+- 📚 Learning modern front-end development
+- 🛠️ Working on personal projects
+- 🌱 Continuously improving my coding skills
+
+---
+
+> "Always learning, always building."
